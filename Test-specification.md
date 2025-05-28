@@ -3,7 +3,6 @@
 <!--StartFragment--><html><head></head><body>
 <hr>
 <h1>Test Specification</h1>
-<p><em>Last edited by Filip Lönnqvist 3 minutes ago</em></p>
 <h2>Test Specification for ToneTeam</h2>
 <h3>Objective</h3>
 <p>This document compiles all test specifications for the ToneTeam application. The tests ensure that the application's functionality meets the requirements from the product backlog.</p>
