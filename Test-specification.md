@@ -117,7 +117,7 @@ TC10.1 | Database - Text storage | #10 | ✅ Active
 <li>Firebase Authentication is used</li>
 <li>No passwords sent in plain text</li>
 </ul>
-<h4>📝 Lyrics Management</h4>
+<h4>Lyrics Management</h4>
 <p><strong>TC5.1 - Create text</strong></p>
 <p><em>Scenario</em>: User creates new lyrics<br>
 <em>Precondition</em>: User is logged in</p>
@@ -196,7 +196,7 @@ TC10.1 | Database - Text storage | #10 | ✅ Active
 <ul>
 <li>All texts remain after logout</li>
 </ul>
-<h4>🎨 Visual Feedback &amp; Performance</h4>
+<h4>Visual Feedback &amp; Performance</h4>
 <p><strong>TC6.1 - Visual feedback on key press</strong></p>
 <p><em>Scenario</em>: Piano keys provide visual response<br>
 <em>Precondition</em>: User is logged in</p>
@@ -223,7 +223,7 @@ TC10.1 | Database - Text storage | #10 | ✅ Active
 <li>Consistent performance over time</li>
 </ul>
 <h3>Automated Test Cases</h3>
-<h4>🤖 Unit Tests (Jest)</h4>
+<h4>Unit Tests (Jest)</h4>
 <p><strong>AT1.1-AT1.2 - Email validation</strong></p>
 <p>Tests: isValidEmail function</p>
 <pre><code class="language-bash">npm run test
